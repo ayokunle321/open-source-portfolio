@@ -1,4 +1,4 @@
-## Open Source Portfolio
+## LLVM Portfolio
 
 Curated list of my open source contributions across IREE, Clang, ClangIR, MLIR, torch-mlir, and LLVM backends. Contributions include NVPTX and AMDGPU builtins, dialect conversions, clang diagnostics, correctness and optimization fixes, and crash fixes.
 
